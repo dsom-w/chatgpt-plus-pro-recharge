@@ -43,7 +43,7 @@ HOME = {
         "ChatGPT Plus 和 Pro 区别, ChatGPT Go Plus Pro 区别, ChatGPT Plus 多少钱, "
         "ChatGPT 充值 支付宝, ChatGPT 充值 微信, GPT 充值, ChatGPT 国内充值"
     ),
-    "cta": "支付宝 / 微信充值 ChatGPT Plus / Pro · 4 步自动到账 · 不要密码 · 不成功原路退款",
+    "cta": "支付宝 / 微信充值 ChatGPT Plus / Pro · 查看实时价格与开通流程",
     "cta_url": "https://okai66.com/?utm_source=github&utm_medium=pages&utm_campaign=recharge-sticky-home",
 }
 
