@@ -10,7 +10,7 @@ cta_url: https://okai66.com/chatgpt-plus?utm_source=github&utm_medium=pages&utm_
 
 # ChatGPT Go、Plus、Pro 区别：按官方定价页逐项对比，该充哪一档
 
-> 最后更新：2026 年 12 月 23 日 · 本页只讲各档区别和怎么选。充值步骤见 [充值入口与 4 步流程](../)，Pro 三档的差别见 [Pro 100、Pro 200、Pro 500 区别](../pro-100-200-500/)。
+> 最后更新：2026 年 12 月 24 日 · 本页只讲各档区别和怎么选。充值步骤见 [充值入口与 4 步流程](../)，Pro 三档的差别见 [Pro 100、Pro 200、Pro 500 区别](../pro-100-200-500/)。
 
 ChatGPT Go Plus Pro 区别集中在模型与用量：四档个人套餐逐级递增，偶尔问答用**免费版**，嫌配额少看 **Go**（可能含广告），高频使用与写代码选 **Plus**，Codex 每周不够再升 **Pro**。
 
@@ -124,7 +124,7 @@ Pro 包含 Plus 的全部内容，官方定价页列出的新增项是：
 
 ### Q：开通 ChatGPT Plus 或 Pro 订阅包含 API 额度吗？
 
-不包含 API 额度。个人网页与客户端的 Plus、Go、Pro 订阅费用和开发者平台的接口调用完全分开计费；如果要在外部程序里调用接口，需要单独去开发者后台按实际用量充值付费。
+Plus 不包含 API 额度。符合条件的付费 Pro 用户可以[另行领取 API 抵用额度](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)，用于关联的 API 组织。它不增加 ChatGPT 或以 ChatGPT 登录的 Codex 用量，也不同于[兑换礼品卡后的钱包余额](../openai-gift-card/)。
 
 ## 资料来源
 

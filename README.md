@@ -1,6 +1,6 @@
 # ChatGPT 充值入口与教程 2026：Plus / Pro 支付宝微信开通、价格与报错排查
 
-> 最后更新：2026 年 12 月 23 日 · 人民币价格按 2026 年 12 月 23 日 OKAI66 套餐页核对；套餐权益与官方规则按 OpenAI 官网及帮助中心核对，出处列在文末。本文包含指向第三方平台 OKAI66 的商业导流入口，与 OpenAI 无隶属关系。
+> 最后更新：2026 年 12 月 24 日 · 人民币价格按 2026 年 12 月 23 日 OKAI66 套餐页核对；套餐权益与官方规则按 OpenAI 官网及帮助中心核对，出处列在文末。本文包含指向第三方平台 OKAI66 的商业导流入口，与 OpenAI 无隶属关系。
 
 要开通 ChatGPT 会员，先看自己账号里有哪些套餐、支持哪些付款方式。下方分别列出官方月费和第三方支付宝、微信报价。**付款方式不会改变官方地区限制，不要向第三方提供登录凭据。**
 
@@ -19,6 +19,9 @@
 | **想了解人民币价格** | Go ¥86、Plus ¥165（商家年卡 ¥1,800）、Pro ¥830–3,800 | [查看人民币价格表](#chatgpt-充值价格gopluspro-各档人民币多少钱) · [四渠道实付对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/) |
 | **不知道选哪个套餐** | 偶尔用看免费/Go，日常办公选 Plus，Codex 撞上限再升 Pro | [Free、Go、Plus、Pro 逐项对比](https://dsom-w.github.io/chatgpt-plus-pro-recharge/go-plus-pro/) |
 | **没有海外信用卡** | 对比官网绑卡、商店内购、虚拟卡与支付宝微信代充 4 条路 | [中国大陆购买 Plus 的 4 种路径](https://imi0801.github.io/chatgpt-plus-guide/without-credit-card/) · [安卓用户开通](https://imi0801.github.io/chatgpt-plus-recharge-guide/android/) |
+| **拿到卡密或 CDK，不知道去哪兑** | 先查发放方。商家码、优惠码和礼品卡的用途不同 | [ChatGPT 卡密怎么用、提示已使用怎么办](https://dsom-w.github.io/chatgpt-plus-pro-recharge/chatgpt-redeem-code/) |
+| **拿到 OpenAI 官方礼品卡** | 兑换限美国境内、美元计费账号；钱包入账后还要单独购买订阅 | [官方卡兑换入口、PIN 无效与余额查询](https://dsom-w.github.io/chatgpt-plus-pro-recharge/openai-gift-card/) |
+| **想用 Apple 礼品卡开 Plus** | 先确认商店支持订阅，再充值 Apple 账户，最后在 iOS 应用内购买 | [从兑换到核对收据](https://dsom-w.github.io/chatgpt-plus-pro-recharge/apple-gift-card/) |
 | **苹果礼品卡充值失败** | 别急着再买新卡，先查地区、含税余额、内购限制与 Pro 限制 | [苹果礼品卡充 ChatGPT 失败 8 种排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/gift-card-failed/) |
 | **已经付款但没有到账** | **切勿重复付款**：官网/商店查收据与恢复购买，OKAI66 先查原单 | [充值没到账排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/not-active/) · [OKAI66 查原订单](https://okai66.com/order?utm_source=github&utm_medium=readme&utm_campaign=recharge-order&utm_content=r05_quick_table_order) |
 | **想取消订阅或退款** | 官网与商店回原渠道取消，代充到期即止；取消不等于退款 | [取消订阅与退款规则](https://dsom-w.github.io/chatgpt-plus-pro-recharge/cancel-refund/) |
@@ -180,6 +183,8 @@
 
 ## 苹果礼品卡充值失败速查
 
+先看卡面：印着 OpenAI 的卡要到[ChatGPT 网页上兑换](https://dsom-w.github.io/chatgpt-plus-pro-recharge/openai-gift-card/)，Apple 礼品卡请按 [App Store 充值与应用内购买步骤](https://dsom-w.github.io/chatgpt-plus-pro-recharge/apple-gift-card/)操作。
+
 在 iPhone 上用美区 Apple 礼品卡开 Plus 卡住时，**没定位原因前不要继续买新卡**，以免余额滞留在用不出去的 Apple 账户里：
 
 - **提示必须在其他国家/地区兑换**：美区卡只能兑换到美区 Apple 账户，中国区账户必然失败。
@@ -249,6 +254,9 @@ Plus 可以买商家年卡，官方与其他档位按月计费。OpenAI 官方�
 - [ChatGPT Pro 100、Pro 200、Pro 500 区别](https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/)
 - [充值后还是免费版怎么办（已付款未到账排查）](https://dsom-w.github.io/chatgpt-plus-pro-recharge/not-active/)
 - [ChatGPT 订阅怎么取消、能不能退款](https://dsom-w.github.io/chatgpt-plus-pro-recharge/cancel-refund/)
+- [ChatGPT 充值卡密怎么用：CDK、官方礼品卡和优惠码的区别](https://dsom-w.github.io/chatgpt-plus-pro-recharge/chatgpt-redeem-code/)
+- [OpenAI 官方礼品卡怎么买、怎么兑换，为什么有余额还是免费版](https://dsom-w.github.io/chatgpt-plus-pro-recharge/openai-gift-card/)
+- [Apple 账户有余额，如何在 iPhone 上开通 Plus](https://dsom-w.github.io/chatgpt-plus-pro-recharge/apple-gift-card/)
 - [苹果礼品卡充 ChatGPT 失败怎么办](https://dsom-w.github.io/chatgpt-plus-pro-recharge/gift-card-failed/)
 - [ChatGPT 账单地址怎么填（国内卡 / 境外卡 / 虚拟卡）](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-billing-address/)
 - [ChatGPT 代充靠谱吗？价格、安全与避坑指南](https://imi0801.github.io/chatgpt-plus-recharge-guide/)
@@ -262,6 +270,7 @@ Plus 可以买商家年卡，官方与其他档位按月计费。OpenAI 官方�
 - [ChatGPT 套餐和价格（官方定价页）](https://chatgpt.com/pricing/)
 - [什么是 ChatGPT Plus？](https://help.openai.com/zh-hans-cn/articles/6950777-what-is-chatgpt-plus)
 - [什么是 ChatGPT Go？](https://help.openai.com/zh-hans-cn/articles/11989085-what-is-chatgpt-go)
+- [购买和兑换 OpenAI 礼品卡](https://help.openai.com/en/articles/20001491-buying-and-redeeming-openai-gift-cards)
 - [关于 ChatGPT Pro 套餐档位](https://help.openai.com/zh-hans-cn/articles/9793128-about-chatgpt-pro-tiers)
 - [为什么我的信用卡交易被拒绝？](https://help.openai.com/zh-hans-cn/articles/7232916-why-was-my-credit-card-declined)
 - [ChatGPT 支持的国家 / 地区](https://help.openai.com/zh-hans-cn/articles/7947663-chatgpt-supported-countries)

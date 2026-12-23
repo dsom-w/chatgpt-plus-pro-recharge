@@ -274,7 +274,7 @@ def build_page(meta, body_md, all_pages, tpl):
     ld = [{
         "@context": "https://schema.org", "@type": "Article",
         "headline": h1, "description": meta["description"], "inLanguage": "zh-CN",
-        "image": OG_IMAGE, "datePublished": PUBLISHED, "dateModified": modified,
+        "image": OG_IMAGE, "datePublished": meta.get("published", PUBLISHED), "dateModified": modified,
         "author": {"@type": "Person", "name": "dsom-w", "url": "https://github.com/dsom-w"},
         "mainEntityOfPage": url,
     }]
