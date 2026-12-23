@@ -24,6 +24,7 @@ SITE_URL = "https://dsom-w.github.io/chatgpt-plus-pro-recharge/"
 REPO_URL = "https://github.com/dsom-w/chatgpt-plus-pro-recharge"
 # 访问统计（自建 Umami）与导流来源名：每个站用自己的 utm_source，OKAI66 那边才能按站区分。
 UMAMI_ID = "bffe97ab-ec82-450f-9aa1-faa82bce9e54"
+REPO = "05"
 UTM_SOURCE = "dsom-pro-recharge"
 OG_IMAGE = SITE_URL + "images/chatgpt/1-1-plans.webp"
 PUBLISHED = "2026-11-11"
@@ -132,19 +133,124 @@ def render_markdown(body_md: str, depth: int) -> str:
 
 # ---------- build ----------
 
-def tag_outbound(page: str, slug: str) -> str:
-    """Stamp every okai66.com link with this site's utm_source / utm_medium.
+# Only public destinations may be included in telemetry. /order is a lookup form,
+# never an order detail URL. A new destination must be classified before publication.
+MERCHANT_PATHS = {"/", "/chatgpt-plus", "/plus-price", "/order", "/help", "/guide",
+                  "/faq", "/codex", "/purchase-credits", "/blog/codex-login-phone-verify"}
+UTM_KEYS = {"utm_source", "utm_medium", "utm_campaign", "utm_content"}
 
-    An existing utm_campaign is kept; links without one get the page slug.
-    README.md itself is untouched, so links on github.com keep their own tags.
-    """
+
+def link_position(section, in_table, button, sticky, footer, slug):
+    if sticky:
+        return "sticky"
+    if footer:
+        return "footer"
+    if section.startswith("常见问题"):
+        return "faq"
+    if section.startswith("资料来源"):
+        return "sources"
+    if section == "关于本文":
+        return "disclosure"
+    if section == "english-summary":
+        return "other"
+    if button:
+        if not section:
+            return "article_top" if slug else "home_hero"
+        return "article_end" if section == "一句话总结" else "article_mid"
+    # Includes the quote link in the note immediately below a price table.
+    if any(term in section for term in ("价格速查", "价格表", "充值价格", "订阅费用对比")):
+        return "price_table"
+    if in_table:
+        return "quick_table" if section.startswith("按你当前") else "table"
+    return "body"
+
+
+def link_intent(path, position, button, slug, campaign, label):
+    # Support overrides even source citations, buttons and stale campaign names.
+    if path == "/order":
+        return "order"
+    if path == "/help":
+        return "help"
+    if position in {"sources", "disclosure", "footer"} or path.startswith(("/guide", "/faq", "/blog/")):
+        return "reference"
+    if path in {"/codex", "/purchase-credits"}:
+        return "codex"
+    if button and slug in {"renew", "cancel-refund"}:
+        return "renew"
+    if campaign in {"recharge-quick", "recharge-step1", "recharge-pro-mid", "recharge-sticky-pro"}:
+        return "plans"
+    if path == "/plus-price" or campaign == "recharge-sticky-home" or "报价" in label:
+        return "price"
+    if "查看当前套餐" in label:
+        return "plans"
+    return "open" if button or path == "/chatgpt-plus" else "reference"
+
+
+def tag_outbound(page: str, slug: str) -> str:
+    """Annotate generated HTML without rewriting article text, IDs or unrelated links."""
+    section = ""
+    in_table = footer = False
+    used = set()
+
     def fix(m):
-        parts = urlsplit(html.unescape(m.group(1)))
-        q = dict(parse_qsl(parts.query))
-        q["utm_source"], q["utm_medium"] = UTM_SOURCE, "pages"
-        q.setdefault("utm_campaign", slug or "home")
-        return 'href="' + html.escape(urlunsplit(parts._replace(query=urlencode(q)))) + '"'
-    return re.sub(r'href="(https://okai66\.com[^"]*)"', fix, page)
+        nonlocal section, in_table, footer
+        token = m[0]
+        if token.startswith("<h2"):
+            heading = re.search(r'\sid="([^"]+)"', token)
+            section = heading[1] if heading else "other"
+            return token
+        if token.startswith(("<table", "</table")):
+            in_table = not token.startswith("</")
+            return token
+        if token.startswith(("<footer", "</footer")):
+            footer = token.startswith("<footer")
+            return token
+
+        tag, label = token.split(">", 1)
+        href = re.search(r'\shref="([^"]+)"', tag)
+        if not href:
+            return token
+        parts = urlsplit(html.unescape(href[1]))
+        if parts.scheme != "https" or parts.netloc != "okai66.com":
+            return token
+        pairs = parse_qsl(parts.query, keep_blank_values=True)
+        q = dict(pairs)
+        if (parts.path not in MERCHANT_PATHS or parts.fragment or len(pairs) != len(q)
+                or set(q) - UTM_KEYS or any(not re.fullmatch(r"[A-Za-z0-9_-]{1,80}", v) for v in q.values())):
+            raise ValueError(f"Unexpected merchant path or parameters: {slug or 'home'}")
+        classes = re.search(r'\sclass="([^"]+)"', tag)
+        button = bool(classes and "cta" in classes[1].split())
+        position = link_position(section, in_table, button, 'data-sticky' in tag, footer, slug)
+        campaign = q.get("utm_campaign", slug or "home")
+        intent = link_intent(parts.path, position, button, slug, campaign, label)
+        if slug == "not-active" and intent not in {"order", "help"}:
+            raise ValueError("not-active must only link to order lookup or support")
+
+        # Strip only our GitHub-specific namespace. Keep legacy Pages campaigns
+        # (some describe a slot rather than the slug) and any explicit content.
+        prefix = f"r{REPO}_"
+        entry = q.get("utm_content", "")
+        if q.get("utm_medium") == "readme" and entry.startswith(prefix):
+            entry = entry[len(prefix):]
+            if not re.fullmatch(f"{position}_{intent}(_[0-9]+)?", entry):
+                raise ValueError(f"README attribution disagrees with layout: {entry}")
+        if not entry:
+            entry = stem = f"{position}_{intent}"
+            n = 1
+            while entry in used:
+                n += 1
+                entry = f"{stem}_{n}"
+        if entry in used:
+            raise ValueError(f"Duplicate entry in {slug or 'home'}: {entry}")
+        used.add(entry)
+        tags = dict(utm_source=UTM_SOURCE, utm_medium="pages", utm_campaign=campaign, utm_content=entry)
+        url = html.escape(urlunsplit(parts._replace(query=urlencode(tags))))
+        attrs = (f'data-entry="{entry}" data-position="{position}" data-intent="{intent}" '
+                 f'data-to="{parts.path}" data-campaign="{campaign}" href="{url}"')
+        return tag.replace(f'href="{href[1]}"', attrs) + ">" + label
+
+    # Only the builder's h2 ids, context boundaries and complete anchors are needed.
+    return re.sub(r'<h2\b[^>]*>|</?(?:table|footer)\b[^>]*>|<a\b[^>]*>.*?</a>', fix, page, flags=re.S)
 
 
 def build_page(meta, body_md, all_pages, tpl):
@@ -180,12 +286,15 @@ def build_page(meta, body_md, all_pages, tpl):
             {"@type": "ListItem", "position": 1, "name": HOME["nav"], "item": SITE_URL},
             {"@type": "ListItem", "position": 2, "name": meta["nav"], "item": url}]})
 
-    page = tpl
+    sticky_path = urlsplit(meta["cta_url"]).path
+    sticky_label = {"/order": "查原订单", "/help": "查看帮助"}.get(sticky_path, "去看看")
+    page = tpl.replace("{{STICKY_LABEL}}", sticky_label)
     for k, v in {
         "TITLE": html.escape(meta["title"]), "H1": html.escape(h1),
         "DESCRIPTION": html.escape(meta["description"]), "KEYWORDS": html.escape(meta["keywords"]),
         "URL": url, "SITE_URL": SITE_URL, "REPO_URL": REPO_URL, "OG_IMAGE": OG_IMAGE,
-        "MODIFIED": modified, "NAV": nav, "CTA": html.escape(meta["cta"]), "CTA_URL": meta["cta_url"],
+        "MODIFIED": modified, "NAV": nav, "CTA": html.escape(meta["cta"]), "CTA_URL": html.escape(meta["cta_url"]),
+        "REPO": REPO, "PAGE": html.escape(meta["slug"] or "home"), "FROM": urlsplit(url).path,
         "JSONLD": json.dumps(ld, ensure_ascii=False, indent=1), "CONTENT": content,
         "ROOT": rel_root, "UMAMI_ID": UMAMI_ID, "HOST": urlsplit(SITE_URL).netloc,
     }.items():

@@ -6,7 +6,7 @@
 
 如果你已经付款但账号仍显示免费版，**先不要重新付款**，直接看下方「已付款但没到账」分流入口核对原订单。
 
-**👉 [ChatGPT 充值入口：支付宝 / 微信开通 Go / Plus / Pro，okai66.com](https://okai66.com/?utm_source=github&utm_medium=readme&utm_campaign=recharge-top)**
+**👉 [ChatGPT 充值入口：支付宝 / 微信开通 Go / Plus / Pro，okai66.com](https://okai66.com/?utm_source=github&utm_medium=readme&utm_campaign=recharge-top&utm_content=r05_home_hero_open)**
 
 ## 按你当前的需求直接跳过去
 
@@ -14,13 +14,13 @@
 
 | 你现在的需求 | 一句话结论 | 直达入口 |
 |---|---|---|
-| **想开通 ChatGPT Plus** | 支付宝 / 微信 4 步开到自己账号，Plus ¥165 / 月 | [看 4 步实操流程](#新用户支付宝--微信-4-步开通流程附截图) · [套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-quick) |
+| **想开通 ChatGPT Plus** | 支付宝 / 微信 4 步开到自己账号，Plus ¥165 / 月 | [看 4 步实操流程](#新用户支付宝--微信-4-步开通流程附截图) · [套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-quick&utm_content=r05_quick_table_plans) |
 | **想开通 ChatGPT Pro** | 分 Pro 100 / 200 / 500 三档，¥830 起，先核对用量再选档 | [Pro 100、200、500 区别与选档](https://dsom-w.github.io/chatgpt-plus-pro-recharge/pro-100-200-500/) |
 | **想了解人民币价格** | Go ¥86、Plus ¥165（商家年卡 ¥1,800）、Pro ¥830–3,800 | [查看人民币价格表](#chatgpt-充值价格gopluspro-各档人民币多少钱) · [四渠道实付对比](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/) |
 | **不知道选哪个套餐** | 偶尔用看免费/Go，日常办公选 Plus，Codex 撞上限再升 Pro | [Free、Go、Plus、Pro 逐项对比](https://dsom-w.github.io/chatgpt-plus-pro-recharge/go-plus-pro/) |
 | **没有海外信用卡** | 对比官网绑卡、商店内购、虚拟卡与支付宝微信代充 4 条路 | [中国大陆购买 Plus 的 4 种路径](https://imi0801.github.io/chatgpt-plus-guide/without-credit-card/) · [安卓用户开通](https://imi0801.github.io/chatgpt-plus-recharge-guide/android/) |
 | **苹果礼品卡充值失败** | 别急着再买新卡，先查地区、含税余额、内购限制与 Pro 限制 | [苹果礼品卡充 ChatGPT 失败 8 种排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/gift-card-failed/) |
-| **已经付款但没有到账** | **切勿重复付款**：官网/商店查收据与恢复购买，OKAI66 先查原单 | [充值没到账排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/not-active/) · [OKAI66 查原订单](https://okai66.com/order?utm_source=github&utm_medium=readme&utm_campaign=recharge-order) |
+| **已经付款但没有到账** | **切勿重复付款**：官网/商店查收据与恢复购买，OKAI66 先查原单 | [充值没到账排查](https://dsom-w.github.io/chatgpt-plus-pro-recharge/not-active/) · [OKAI66 查原订单](https://okai66.com/order?utm_source=github&utm_medium=readme&utm_campaign=recharge-order&utm_content=r05_quick_table_order) |
 | **想取消订阅或退款** | 官网与商店回原渠道取消，代充到期即止；取消不等于退款 | [取消订阅与退款规则](https://dsom-w.github.io/chatgpt-plus-pro-recharge/cancel-refund/) |
 
 ## 目录
@@ -48,7 +48,7 @@
 | **Pro 200** | **¥1,500 / 月** | $200 | 高强度开发、长任务、大项目 |
 | **Pro 500** | **¥3,800 / 月** | $500 | 多项目并行，需要在更多模型上用超快模式 |
 
-- 人民币价格会随汇率和渠道成本浮动，下单前以 [套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-price) 实时显示为准；在线付款手续费在支付页面单独显示。
+- 人民币价格会随汇率和渠道成本浮动，下单前以 [套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-price&utm_content=r05_price_table_price) 实时显示为准；在线付款手续费在支付页面单独显示。
 - **Plus 年卡 ¥1,800 / 年** 是 OKAI66 自定的商家套餐（客服核对账号后开通），OpenAI 官方个人订阅只有按月计费。
 - 官方美元价来自 OpenAI 帮助中心，官方定价页按所在地区显示当地货币，结算时部分地区会另加税费；各渠道实付差价可参考 [ChatGPT Plus 人民币价格表](https://imi0801.github.io/chatgpt-plus-recharge-guide/price/)。
 
@@ -91,17 +91,17 @@
 
 在 OKAI66 从 Plus 升 Pro 属于覆盖开通，新套餐从当天重算一个月、原剩余天数不叠加，快到期时再升最划算。
 
-**👉 [查看 Go / Plus / Pro 各档实时价格，okai66.com 套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-choose)**
+**👉 [查看 Go / Plus / Pro 各档实时价格，okai66.com 套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-choose&utm_content=r05_article_mid_price)**
 
 ## 新用户支付宝 / 微信 4 步开通流程（附截图）
 
-官网可用的付款方式以所在地区和结算页为准。本文的支付宝、微信示例由第三方商家收款，不是 OpenAI 官方支付渠道。下面以 [OKAI66](https://okai66.com/?utm_source=github&utm_medium=readme&utm_campaign=recharge-steps-intro) 为例（截图为 2026 年 10 月界面，价格已遮盖，目前套餐页新增了 Go 与 Pro 500，下单条件以当前页面为准）。
+官网可用的付款方式以所在地区和结算页为准。本文的支付宝、微信示例由第三方商家收款，不是 OpenAI 官方支付渠道。下面以 [OKAI66](https://okai66.com/?utm_source=github&utm_medium=readme&utm_campaign=recharge-steps-intro&utm_content=r05_body_reference) 为例（截图为 2026 年 10 月界面，价格已遮盖，目前套餐页新增了 Go 与 Pro 500，下单条件以当前页面为准）。
 
 **下单前先确认 5 件事**：① 目标账号能正常登录；② 确认登录邮箱与工作区；③ 核对现有订阅、扣款和续费状态；④ 看清总价、有效期与退款条件；⑤ 如果需要分享密码、验证码或登录会话，停止下单。
 
 ### 第 1 步：选择 ChatGPT Go、Plus 或 Pro 充值套餐
 
-打开 [套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-step1)，选择对应套餐，点「立即升级」进入下单页。同一个账号只下一单，不要重复提交。
+打开 [套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-step1&utm_content=r05_body_plans)，选择对应套餐，点「立即升级」进入下单页。同一个账号只下一单，不要重复提交。
 
 ![OKAI66 套餐页：选择 ChatGPT Plus 或 Pro 套餐开始充值](images/chatgpt/1-1-plans.webp)
 
@@ -141,7 +141,7 @@
 
 ![ChatGPT 设置页显示 Plus 会员与到期日](images/chatgpt/4-2-account.webp)
 
-**👉 [查看当前报价和下单条件，okai66.com](https://okai66.com/?utm_source=github&utm_medium=readme&utm_campaign=recharge-steps)**
+**👉 [查看当前报价和下单条件，okai66.com](https://okai66.com/?utm_source=github&utm_medium=readme&utm_campaign=recharge-steps&utm_content=r05_article_mid_price_2)**
 
 ## 在官网自己付款时的常见报错排查
 
@@ -157,7 +157,7 @@
 
 确认手里没有符合条件的海外卡、且未产生重复扣款时，可用支付宝或微信替代：
 
-**👉 [不用海外卡，支付宝 / 微信充值 ChatGPT Plus，okai66.com](https://okai66.com/chatgpt-plus?utm_source=github&utm_medium=readme&utm_campaign=recharge-declined)**
+**👉 [不用海外卡，支付宝 / 微信充值 ChatGPT Plus，okai66.com](https://okai66.com/chatgpt-plus?utm_source=github&utm_medium=readme&utm_campaign=recharge-declined&utm_content=r05_article_mid_open)**
 
 ## 已付款但没到账怎么处理（切勿重复付款）
 
@@ -167,7 +167,7 @@
 按你实际的付款渠道先查原单：
 
 - **在官网或 Apple / Google 商店扣款**：先查银行账单是不是「待处理（Pending）」预授权冻结；确认已入账后，核对当前登录邮箱（特别留意 Apple 隐藏邮箱 `@privaterelay.appleid.com`），手机端在 App 设置里点「恢复购买」，仍未生效带收据联系原收款方。
-- **在 OKAI66 扣款**：直接回原订单页或通过 [OKAI66 订单查询](https://okai66.com/order?utm_source=github&utm_medium=readme&utm_campaign=recharge-order) 输入下单手机号/邮箱核对进度。常见异常处理如下：
+- **在 OKAI66 扣款**：直接回原订单页或通过 [OKAI66 订单查询](https://okai66.com/order?utm_source=github&utm_medium=readme&utm_campaign=recharge-order&utm_content=r05_body_order) 输入下单手机号/邮箱核对进度。常见异常处理如下：
 
 | 现象 | 常见原因 | 对应处理 |
 |---|---|---|
@@ -271,7 +271,7 @@ Plus 可以买商家年卡，官方与其他档位按月计费。OpenAI 官方�
 - [OpenAI iOS 升级说明](https://help.openai.com/en/articles/7905739-chatgpt-ios-app-upgrading-to-a-paid-subscription) · [OpenAI 使用条款](https://openai.com/policies/terms-of-use/)
 - [如何退出所有设备（OpenAI 帮助中心）](https://help.openai.com/en/articles/9243857-how-do-i-log-out-of-all-of-my-devices)
 
-充值流程、人民币价格和售后规则来自 [OKAI66 套餐页](https://okai66.com/plus-price) 与 [充值教程](https://okai66.com/guide)（核对日期 2026 年 12 月 23 日）。
+充值流程、人民币价格和售后规则来自 [OKAI66 套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=home&utm_content=r05_sources_reference) 与 [充值教程](https://okai66.com/guide?utm_source=github&utm_medium=readme&utm_campaign=home&utm_content=r05_sources_reference_2)（核对日期 2026 年 12 月 23 日）。
 
 ## 关于本文
 

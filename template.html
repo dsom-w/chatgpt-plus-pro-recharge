@@ -74,9 +74,10 @@ body.no-sticky{padding-bottom:24px}body.no-sticky .sticky{display:none}
 @media (max-width:520px){.sticky-text{font-size:.84em}.sticky .cta{padding:9px 12px;font-size:.9em}}
 .site-foot{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-size:.88em;color:var(--muted)}
 </style>
-<script defer src="https://abc.okai66.com/script.js" data-website-id="{{UMAMI_ID}}" data-domains="{{HOST}}"></script>
+<script defer src="{{ROOT}}tracking.js"></script>
+<script defer src="https://abc.okai66.com/script.js" data-website-id="{{UMAMI_ID}}" data-domains="{{HOST}}" data-before-send="cleanGuideEvent" data-exclude-search="true" data-exclude-hash="true"></script>
 </head>
-<body>
+<body data-repo="{{REPO}}" data-page="{{PAGE}}" data-from="{{FROM}}">
 <main>
 <nav class="site-nav" aria-label="站内导航">{{NAV}}</nav>
 <p class="site-head"><a href="{{REPO_URL}}" target="_blank" rel="noopener">GitHub 仓库</a> · <time datetime="{{MODIFIED}}">更新于 {{MODIFIED}}</time></p>
@@ -91,11 +92,10 @@ body.no-sticky{padding-bottom:24px}body.no-sticky .sticky{display:none}
 <div class="sticky" id="sticky" role="complementary">
   <div class="sticky-in">
     <div class="sticky-text">{{CTA}}</div>
-    <a class="cta" href="{{CTA_URL}}" target="_blank" rel="noopener">去看看 →</a>
+    <a class="cta" data-sticky href="{{CTA_URL}}" target="_blank" rel="noopener">{{STICKY_LABEL}} →</a>
     <button class="sticky-x" type="button" aria-label="关闭" onclick="document.body.classList.add('no-sticky');try{sessionStorage.setItem('hideCta','1')}catch(e){}">×</button>
   </div>
 </div>
 <script>try{if(sessionStorage.getItem('hideCta')==='1')document.body.classList.add('no-sticky')}catch(e){}</script>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://okai66.com"]');if(a&&window.umami){try{umami.track('okai66_click',{to:new URL(a.href).pathname,from:location.pathname})}catch(_){}}});</script>
 </body>
 </html>
