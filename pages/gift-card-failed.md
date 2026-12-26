@@ -67,6 +67,8 @@ cta_url: https://okai66.com/?utm_source=github&utm_medium=pages&utm_campaign=rec
 
 **处理**：官方给的办法有两个：稍后再试；或者在网页端登录同一个 ChatGPT 账号查看可用的购买选项。网页端可用的付款方式以结账页为准，不能用 Apple 账户余额付款；网页绑卡若遇到拦截，可按 [ChatGPT 付款失败](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-payment-declined/) 排查。
 
+**如果提示的是「购买未完成，已提交至 Apple 支持以供审核」**，先按 [Apple 购买审核排查表](https://imi0801.github.io/chatgpt-subscription-guide-zh/guides/apple-review.html) 核对购买记录、收据和扣款状态。原订单还在待处理时，不要换到网页端重买。
+
 ### 6. iPhone App 里找不到 ChatGPT Pro，只能开 Plus
 
 **原因**：iOS 应用展示的是当前账号可选的套餐和结账方式。没看到目标档位不等于礼品卡余额不足。

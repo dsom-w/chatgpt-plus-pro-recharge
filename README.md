@@ -92,6 +92,8 @@
 - **第一次付费、日常办公写作与轻度写代码**：选 **Plus**，大多数人用不满上限前无需直接上 Pro。
 - **Plus 的 Codex 额度每周都提前用完**：升级 **Pro 100**；Pro 100 仍经常不够再看 **Pro 200**；需要更高用量或更多模型的超快模式再考虑 **Pro 500**。
 
+已经有 Plus？如果原订阅在官网或应用商店，先按 [ChatGPT 订阅指南](https://imi0801.github.io/chatgpt-subscription-guide-zh/) 查升级入口、当次应付金额和下次续费日。不要把商家的覆盖规则套到原订阅上。
+
 在 OKAI66 从 Plus 升 Pro 属于覆盖开通，新套餐从当天重算一个月、原剩余天数不叠加，快到期时再升最划算。
 
 **👉 [查看 Go / Plus / Pro 各档实时价格，okai66.com 套餐页](https://okai66.com/plus-price?utm_source=github&utm_medium=readme&utm_campaign=recharge-choose&utm_content=r05_article_mid_price)**
@@ -195,6 +197,8 @@
 8 种完整报错定位、退卡与替代方案见 [苹果礼品卡充 ChatGPT 失败怎么办](https://dsom-w.github.io/chatgpt-plus-pro-recharge/gift-card-failed/)。
 
 ## 续费、取消与退款规则
+
+只想用 1 个月，或忘了当初在哪个平台订的？[会员首月手册](https://dsom-w.github.io/chatgpt-membership-handbook/)把查收据、核对扣款和停续费的步骤按时间排好了。
 
 - **官网与商店订阅（会自动续费）**：在哪个渠道订就回哪个渠道取消（网页在「设置 → 账单」，iPhone 在系统「订阅」，安卓在 Google Play「订阅」），官方建议至少提前 24 小时操作；取消后可用到当前账期结束。
 - **第三方代充（不自动续费）**：在 OKAI66 充值的月卡到期自动停，无需手动取消，账单页显示「不再续订」属正常现象；想续费建议到期前 1–2 天或到期后再充，避免覆盖剩余天数（详见 [ChatGPT Plus 续费规则](https://imi0801.github.io/chatgpt-plus-recharge-guide/renew/)）。

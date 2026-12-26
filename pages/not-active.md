@@ -30,6 +30,8 @@ cta_url: https://okai66.com/order?utm_source=github&utm_medium=pages&utm_campaig
 
 ## 第二步：官网或手机应用商店已扣款，仍是免费版怎么排查
 
+如果 iPhone 上还是 Plus，只有电脑或安卓手机显示 Free，先别退出那台能用的设备。按[换设备后核对订阅账号的步骤](https://dsom-w.github.io/chatgpt-membership-handbook/handbook/device-switch.html)对照两端的登录方式和账号邮箱，不要在新设备上再买一次。
+
 如果你是在 `chatgpt.com`、Apple App Store 或 Google Play 自己付款的，按 OpenAI 帮助中心的排查顺序逐项核对：
 
 1. **确认登录的是不是收据上的同一个账号。** 在网页端打开「设置 → 账户」核对当前邮箱。邮箱相同但登录方式不同（例如购买时用 Google 登录，后来用邮箱密码登录），可能进了不同账号；归属规则见 [换账号或换邮箱后 ChatGPT Plus 还在吗](https://imi0801.github.io/chatgpt-plus-guide/chatgpt-plus-change-account/)。
